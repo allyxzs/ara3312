@@ -1,0 +1,10 @@
+name: ara3312
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Prime Numbers Visual Builder — builds prime numbers visually: perimeter, area, copies and diagonal at any scale (ARA 3312, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3312:
+    main: src/main.cr
