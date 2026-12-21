@@ -1,0 +1,33 @@
+{
+ "n": 3312,
+ "name": "Prime Numbers Visual Builder",
+ "function": "builds prime numbers visually: perimeter, area, copies and diagonal at any scale",
+ "palette": "#a78bfa",
+ "layout": "rail",
+ "port": 33120,
+ "defaults": [
+  2.0,
+  4.0,
+  100.0,
+  12.0
+ ],
+ "result": [
+  8.0,
+  4.0,
+  17.92,
+  2.83
+ ],
+ "inputs": [
+  "Side / radius",
+  "Copies to build",
+  "Scale (%)",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Perimeter (one)",
+  "Area (one)",
+  "Total area with margin",
+  "Diagonal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"30\" cy=\"35\" r=\"11\" fill=\"#a78bfa\"/><circle cx=\"62\" cy=\"35\" r=\"11\" fill=\"#a78bfa\" opacity=\".65\"/><circle cx=\"92\" cy=\"35\" r=\"11\" fill=\"#a78bfa\" opacity=\".4\"/><circle cx=\"46\" cy=\"72\" r=\"11\" fill=\"#a78bfa\" opacity=\".8\"/><circle cx=\"78\" cy=\"72\" r=\"11\" fill=\"#a78bfa\"/></svg>"
+}
